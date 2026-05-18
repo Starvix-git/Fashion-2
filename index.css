@@ -1,0 +1,26 @@
+.images {
+    transition: transfrom 0.3s ease;
+    cursor: pointer;
+}
+
+.images:hover {
+    transform: scale(1.05);
+}
+
+.jj{
+padding: 20px;
+margin: 10px;
+border: solid wheat;
+border-radius: 30px;
+background-image:url(mk/shoe\ \(4\).jpg);
+height: 50vh;
+animation: slidebackground 3s infinite;
+}
+@keyframes slidebackground{
+
+    10%{background-image: url(mk/shoe\ \(1\).jpg);}
+    
+    50%{background-image: url(mk/shoe\ \(2\).jpg);}
+    100%{background-image: url(mk/shoe\ \(3\).jpg);
+    }
+}
